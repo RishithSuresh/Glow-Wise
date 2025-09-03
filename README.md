@@ -1,6 +1,6 @@
 # 🌟 Glow Wise
 
-> **Glow Wise** is a holistic wellness platform empowering users to track and improve their health, nutrition, sleep, mood, and mindfulness. It combines a robust backend (Node.js, PHP, SQL) with a modern, interactive frontend (HTML, CSS, JS).
+> **Glow Wise** is a holistic wellness platform empowering women users to track and improve their health, nutrition, sleep, mood, and mindfulness. It combines a robust backend (Node.js, PHP, SQL) with a modern, interactive frontend (HTML, CSS, JS).
 
 ---
 
